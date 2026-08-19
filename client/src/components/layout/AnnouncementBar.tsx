@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { api } from '../../services/api';
 import { BusinessSettingsDTO } from '@shared/types';
-import { DEFAULT_BUSINESS_SETTINGS } from '@shared/constants';
+import { DEFAULT_BUSINESS_SETTINGS } from '../../constants';
 
 export const AnnouncementBar: React.FC = () => {
   const [settings, setSettings] = useState<BusinessSettingsDTO>(DEFAULT_BUSINESS_SETTINGS);

@@ -3,7 +3,7 @@ import { Save, Phone } from 'lucide-react';
 import { api } from '../../services/api';
 import { useToast } from '../../context/ToastContext';
 import { BusinessSettingsDTO } from '@shared/types';
-import { DEFAULT_BUSINESS_SETTINGS } from '@shared/constants';
+import { DEFAULT_BUSINESS_SETTINGS } from '../../constants';
 
 export const AdminSettingsPage: React.FC = () => {
   const { success, error } = useToast();

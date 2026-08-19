@@ -75,7 +75,7 @@ export class ZzipiPaymentProvider implements PaymentProvider {
         body: JSON.stringify(payload),
       });
 
-      const data = await response.json();
+      const data = (await response.json()) as any;
 
       if (!response.ok || !data.success) {
         throw new Error(data.message || 'Zzipi payment initiation failed');
@@ -124,7 +124,7 @@ export class ZzipiPaymentProvider implements PaymentProvider {
         },
       });
 
-      const data = await response.json();
+      const data = (await response.json()) as any;
 
       if (!response.ok || !data.success) {
         return {
@@ -235,7 +235,7 @@ export class ZzipiPaymentProvider implements PaymentProvider {
           reason,
         }),
       });
-      const data = await response.json();
+      const data = (await response.json()) as any;
       return {
         success: !!data.success,
         message: data.message || (data.success ? 'Refund processed' : 'Refund failed'),
