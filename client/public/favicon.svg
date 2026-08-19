@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="25" fill="#1D4ED8" />
+  <text x="32" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="900" fill="#FFFFFF">L</text>
+  <circle cx="75" cy="25" r="16" fill="#F97316" />
+  <polygon points="73,15 82,23 76,26 80,34 70,25 76,23" fill="#FFFFFF" />
+</svg>
